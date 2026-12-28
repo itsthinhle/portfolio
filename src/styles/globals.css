@@ -1,0 +1,11 @@
+/* Note: you only need to import tailwindcss once in your main globals.css file.
+Do not repeat it inside your smaller partial files.*/
+@import "tailwindcss";
+
+@import "./colors.css";
+@import "./opacities.css";
+
+@import "./utilities.css";
+
+@import "./base.css";
+@import "./components.css";

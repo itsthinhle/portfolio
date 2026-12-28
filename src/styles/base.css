@@ -1,0 +1,10 @@
+@layer base {
+    :root {
+        /* Enables light-dark() and styles native browser scrollbars/inputs */
+        color-scheme: light dark;
+    }
+
+    h1, h2 {
+        @apply font-semibold tracking-tight
+    }
+}

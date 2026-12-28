@@ -1,0 +1,10 @@
+@theme {
+  /* Note: the parameters are prioritized for the dark theme */
+  --color-primary: light-dark(var(--color-white), var(--color-mist-900));
+  --color-primary-100: light-dark(var(--color-mist-900), var(--color-mist-100));
+  --color-secondary: light-dark(var(--color-mist-900), var(--color-white));
+  --color-secondary-400: light-dark(var(--color-mist-500), var(--color-mist-400));
+  --color-accent: light-dark(var(--color-blue-600), var(--color-amber-400));
+  --color-accent-500: light-dark(var(--color-blue-600), var(--color-amber-500));
+  --color-backdrop: light-dark(var(--color-mist-950), var(--color-mist-950));
+}

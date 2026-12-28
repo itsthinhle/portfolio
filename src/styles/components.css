@@ -1,0 +1,32 @@
+@layer components {
+    /* SPACING */
+    .page-px { /* Being used widely */
+        @apply px-6 lg:px-8
+    }
+
+    .pt-16-32 { /* Footer */
+        @apply pt-16 sm:pt-24 lg:pt-32
+    }
+
+    .py-32-56 { /* Hero section */
+        @apply py-32 sm:py-48 lg:py-56
+    }
+
+    /* FONT SIZES */
+    .text-sm-base {
+        /* Note: All the texts with font size sm have leading-6 */
+        @apply text-sm sm:text-base leading-6;
+    }
+    .text-base-lg {
+        /* Note: All the texts with font size base have leading-7 */
+        @apply text-base sm:text-lg leading-7;
+    }
+
+    .text-lg-2xl {
+        @apply text-lg sm:text-xl lg:text-2xl;
+    }
+
+    .text-5xl-8xl {
+        @apply text-5xl sm:text-7xl lg:text-8xl;
+    }
+}

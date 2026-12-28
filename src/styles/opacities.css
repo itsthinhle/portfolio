@@ -1,0 +1,19 @@
+/* Light theme - Default */
+:root {
+    color-scheme: light;
+    --opacity-boundary: 15%;
+    --opacity-backdrop: 25%;
+}
+
+/* Dark theme */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --opacity-boundary: 15%;
+        --opacity-backdrop: 50%;
+    }
+}
+
+.opacity-backdrop {
+    opacity: var(--opacity-backdrop);
+}
