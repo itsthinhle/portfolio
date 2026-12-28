@@ -1,7 +1,7 @@
 import {HugeiconsIcon} from "@hugeicons/react";
-import {Facebook02Icon, TiktokIcon, Github01Icon} from "@hugeicons-pro/core-solid-sharp";
+import {Facebook02Icon, Github01Icon} from "@hugeicons-pro/core-solid-sharp";
 import {InstagramIcon} from "@hugeicons-pro/core-stroke-standard";
-import {YoutubeIcon} from "@hugeicons-pro/core-solid-standard";
+import {YoutubeIcon, Linkedin01Icon} from "@hugeicons-pro/core-solid-standard";
 
 export const socialMedia = [
   {
@@ -15,9 +15,9 @@ export const socialMedia = [
     href: 'https://www.instagram.com/itsthinhle'
   },
   {
-    name: 'Tiktok',
-    icon: <HugeiconsIcon icon={TiktokIcon} />,
-    href: 'https://www.tiktok.com/@itsthinhle'
+    name: 'LinkedIn',
+    icon: <HugeiconsIcon icon={Linkedin01Icon} />,
+    href: 'https://www.linkedin.com/in/itsthinhle/'
   },
   {
     name: 'Github',
