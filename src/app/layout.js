@@ -18,12 +18,12 @@ export default function RootLayout({ children }) {
             //   header
             //   main (take over the middle space)
             //   footer
-            'min-h-dvh grid grid-rows-[auto_1fr_auto]',
-            'bg-primary text-secondary relative'
+            'min-h-dvh grid grid-rows-[auto_1fr_auto] relative',
+            'bg-white-900 text-900-white'
           ])}>
       <header className={clsx([
         'sticky top-0 inset-x-0 z-50',
-        'border-b border-secondary/(--opacity-boundary)'
+        'border-b border-200-white-boundary-opacity'
       ])}>
         <HeaderNavigationMenu />
       </header>

@@ -32,14 +32,12 @@ export default function HeaderNavigationMenu() {
   return <>
     <div
       className={clsx([
-        'page-px py-6 bg-primary',
+        'page-px py-6 bg-white-900',
         "flex items-center justify-between"
       ])}>
       <LogoIcon />
       <nav
         aria-label="Header navigation menu"
-        // https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements#labeling_section_content
-        aria-labelledby="primary-navigation"
         className="hidden lg:flex gap-x-12">
         {
           navigationItems.map((_navigationItem, _index) => {
@@ -48,7 +46,7 @@ export default function HeaderNavigationMenu() {
                 key={_index}
                 href={_navigationItem.path}
                 className={clsx([
-                  'text-sm-base font-semibold',
+                  'text-sm-base leading-6 font-semibold',
                   isActiveNavigationItem(pathname, _navigationItem.path)
                     ? 'text-accent'
                     : 'hover:text-accent'
@@ -82,7 +80,7 @@ export default function HeaderNavigationMenu() {
           className={clsx([
             'fixed inset-y-0 right-0',
             'w-full sm:max-w-sm page-px py-6',
-            'bg-primary sm:ring-1 sm:ring-primary-100/(--opacity-boundary)'
+            'bg-white-900 sm:ring-1 sm:ring-900-100/(--opacity-boundary)'
           ])}>
           <div className="flex items-center justify-between">
             <LogoIcon onClick={() => setIsVerticalNavigationMenuOpen(false)} />
@@ -97,10 +95,7 @@ export default function HeaderNavigationMenu() {
             aria-label="Vertical navigation menu"
             // https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements#labeling_section_content
             aria-labelledby="vertical-navigation"
-            className={clsx([
-              'mt-6 flex flex-col gap-y-2',
-
-            ])}>
+            className={'mt-6 flex flex-col gap-y-2'}>
             {
               navigationItems.map((_navigationItem, _index) => {
                   return <Link
@@ -108,7 +103,7 @@ export default function HeaderNavigationMenu() {
                     key={_index}
                     href={_navigationItem.path}
                     className={clsx([
-                      'text-base-lg font-semibold py-2',
+                      'text-base-lg leading-7 font-semibold py-2',
                       isActiveNavigationItem(pathname, _navigationItem.path)
                         ? 'text-accent'
                         : 'hover:text-accent'

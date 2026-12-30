@@ -11,11 +11,11 @@ export default function FooterNavigationMenu() {
   const pathname = usePathname()
   return <>
     <div className={clsx([
-      'page-px py-12 mt-24',
-      'border-t border-secondary/(--opacity-boundary)'
+      'page-px py-12',
+      'border-t border-200-white-boundary-opacity'
     ])}>
-      <div className={'mx-auto max-w-7xl text-secondary-400'}>
-        <nav className={'flex flex-wrap justify-center gap-x-12 gap-y-3 text-sm-base -mb-6'}>
+      <div className={'mx-auto max-w-7xl text-600-400'}>
+        <nav className={'flex flex-wrap justify-center gap-x-12 gap-y-3 text-sm-base leading-6 -mb-6'}>
           {
             navigationItems.map((_navigationItem, _index) => {
               return <Link

@@ -1,8 +1,8 @@
-import {aboutMeMege, blogsPage, contactMePage, homePage, projectsPage} from "@/constants/page-metadata";
+import {aboutMePage, blogsPage, contactMePage, homePage, projectsPage} from "@/constants/page-metadata";
 
 export const navigationItems = [
   homePage,
-  aboutMeMege,
+  aboutMePage,
   projectsPage,
   blogsPage,
   contactMePage

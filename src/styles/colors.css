@@ -1,10 +1,17 @@
 @theme {
-  /* Note: the parameters are prioritized for the dark theme */
-  --color-primary: light-dark(var(--color-white), var(--color-mist-900));
-  --color-primary-100: light-dark(var(--color-mist-900), var(--color-mist-100));
-  --color-secondary: light-dark(var(--color-mist-900), var(--color-white));
-  --color-secondary-400: light-dark(var(--color-mist-500), var(--color-mist-400));
+  --color-white-900: light-dark(var(--color-white), var(--color-neutral-900));
+  --color-600-400: light-dark(var(--color-neutral-600), var(--color-neutral-400));
+  --color-900-white: light-dark(var(--color-neutral-900), var(--color-white));
+  --color-500-400: light-dark(var(--color-neutral-500), var(--color-neutral-400));
+  --color-900-100: light-dark(var(--color-neutral-900), var(--color-neutral-100));
+  /* light: neutral-200, dark: white/--opacity-boundary*/
+  --color-200-white-boundary-opacity: light-dark(
+          var(--color-neutral-200),
+          --alpha(var(--color-white) / var(--opacity-boundary))
+  );
   --color-accent: light-dark(var(--color-blue-600), var(--color-amber-400));
   --color-accent-500: light-dark(var(--color-blue-600), var(--color-amber-500));
-  --color-backdrop: light-dark(var(--color-mist-950), var(--color-mist-950));
+  /* Same values: doesn't need -950-950 */
+  --color-backdrop: light-dark(var(--color-neutral-950), var(--color-neutral-950));
+
 }

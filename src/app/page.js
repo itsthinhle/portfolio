@@ -10,7 +10,7 @@ export const metadata = {
   description: homePage.description
 }
 
-export default function Home() {
+export default function HomePage() {
   return (
     <div className={'page-px py-32-56'}>
       <section className={'mx-auto max-w-2xl text-center'}>
@@ -18,7 +18,7 @@ export default function Home() {
           From curiosity to reality
         </Text>
         <Text as={'p'} className={clsx([
-          'mt-8 text-secondary-400',
+          'mt-8 text-500-400',
           'text-lg-2xl font-medium text-pretty leading-8'
         ])}>
           &ldquo;A creative mind builds not just for answers,<br/>but to
@@ -27,7 +27,7 @@ export default function Home() {
         <Link
           className={clsx([
             'mt-10 flex items-center justify-center gap-x-1',
-            'text-sm-base font-semibold'
+            'text-sm-base leading-6 font-semibold'
           ])}
           aria-label={'View my projects link'}
           href={projectsPage.path}>
